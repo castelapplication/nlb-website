@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NLB Nachhaltige Liegenschaften Brandenburg</title>
-<meta name="description" content="NLB entwickelt, plant und realisiert Immobilienprojekte in Brandenburg.">
+<meta name="description" content="NLB erwirbt, saniert und vermietet Wohnhäuser in Brandenburger Mittelstädten.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon-180.png">
@@ -14,7 +14,7 @@
   [hidden]{display:none!important}
   :root {
     --bg: #f5f5f1; --fg: #1b1d1b; --ink: #1f2a44; --muted: #6c706b; --rule: #d6d7d1; --accent: #1f2a44;
-    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --serif: "Bodoni Moda", "Source Serif 4", Georgia, "Times New Roman", serif;
     --field: #ffffff; --font: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; --measure: 36rem;
   }
   @media (prefers-color-scheme: dark) {
@@ -22,6 +22,7 @@
   }
   :root[data-theme="dark"] { --bg: #161815; --fg: #e8e8e2; --ink: #d9deea; --muted: #9a9e97; --rule: #2d302c; --accent: #aab6d3; --field: #1f221e; color-scheme: dark; }
   @font-face { font-family: "Source Serif 4"; src: url("fonts/source-serif-4-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Bodoni Moda"; src: url("bodoni-moda-latin-opsz-normal.woff2") format("woff2"); font-weight: 400 900; font-style: normal; font-display: swap; }
   * { box-sizing: border-box; }
   html { height: 100%; }
   body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 1.0625rem; line-height: 1.55; -webkit-font-smoothing: antialiased;
@@ -30,7 +31,7 @@
   a:hover, a:focus-visible { color: var(--accent); }
   a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
   p { margin: 0; }
-  h1, h2 { font-family: var(--serif); font-weight: 400; margin: 0; text-wrap: balance; color: var(--ink); }
+  h1, h2 { font-family: var(--serif); font-weight: 500; font-optical-sizing: none; font-variation-settings: "opsz" 8; margin: 0; text-wrap: balance; color: var(--ink); }
   .wrap { max-width: 72rem; margin: 0 auto; }
   header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rule); }
   body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
@@ -91,6 +92,31 @@
   .note { font-size: 0.9rem; color: var(--muted); }
   footer { padding-block: 3rem 3rem; font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; border-top: 1px solid var(--rule); }
   footer .logo-wrap { flex-basis: 100%; }
+  .home-hero { display: flex; flex-wrap: wrap; gap: 2.5rem 3.5rem; align-items: flex-end; border-bottom: 1px solid var(--rule); padding-block: clamp(2.5rem, 5vw, 4rem); }
+  .home-hero .txt { flex: 1 1 22rem; min-width: 0; display: grid; gap: 1.4rem; }
+  .home-hero h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); line-height: 1.12; }
+  .home-hero figure { flex: 1.35 1 28rem; min-width: 0; margin: 0; }
+  .home-hero img, .pair img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  figcaption { font-size: 0.82rem; color: var(--muted); margin-top: 0.8rem; }
+  .eyebrow { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.14em; text-transform: uppercase; }
+  .head { display: grid; gap: 0.7rem; max-width: 40rem; margin-bottom: 2.2rem; }
+  .head h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); line-height: 1.2; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+  .pair figure { margin: 0; }
+  .pair figcaption { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.9rem; }
+  .pair figcaption b { color: var(--ink); }
+  .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; }
+  .steps > div, .doors a { border-top: 2px solid var(--ink); padding-top: 1rem; display: grid; gap: 0.5rem; align-content: start; }
+  .steps h3, .doors h3, .units h3 { font-family: var(--serif); font-weight: 500; font-optical-sizing: none; font-variation-settings: "opsz" 8; font-size: 1.4rem; margin: 0; color: var(--ink); }
+  .steps p, .doors p { font-size: 0.95rem; }
+  .group { background: #1f2a44; color: #ffffff; padding: clamp(2rem, 5vw, 4rem); }
+  .group .eyebrow, .group .sub { color: #c9ced9; }
+  .group h2, .group h3 { color: #ffffff; }
+  .units { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+  .units > div { border-top: 1px solid #6b7690; padding-top: 1.2rem; display: grid; gap: 0.5rem; align-content: start; }
+  .units .sub { font-size: 0.9rem; }
+  .doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  @media (max-width: 760px) { .pair, .steps, .units, .doors { grid-template-columns: minmax(0, 1fr); } }
   @media (prefers-reduced-motion: no-preference) { .menu { animation: fade 160ms ease-out; } @keyframes fade { from { opacity: 0; } } }
 </style>
 </head>
@@ -134,25 +160,68 @@
 
 <main class="wrap" id="top">
 
-  <section class="hero">
-    <h1>NLB entwickelt, plant und realisiert Immobilienprojekte in Brandenburg – aus Verbundenheit zu einer der interessantesten Wachstumsregionen im Bundesgebiet.</h1>
+  <div class="home-hero">
+    <div class="txt">
+      <div class="eyebrow">Nachhaltige Liegenschaften Brandenburg</div>
+      <h1>Aus leerstehenden Altbauten werden wieder Wohnhäuser.</h1>
+      <p>NLB erwirbt, saniert und vermietet Wohnhäuser in Brandenburger Mittelstädten. Jedes Haus einzeln, mit eigener Planung und eigener Verwaltung vor Ort.</p>
+    </div>
+    <figure>
+      <img src="wes2-nachher.jpg" width="880" height="660" alt="Saniertes Wohnhaus Weßlaustraße 2 in Jüterbog, Gesamtansicht" loading="eager">
+      <figcaption>Weßlaustraße 2, Jüterbog. Kernsaniert, sieben Wohnungen, vollvermietet.</figcaption>
+    </figure>
+  </div>
+
+  <section id="case">
+    <div class="head">
+      <div class="eyebrow">Case Study</div>
+      <h2>Weßlaustraße 2, vom Leerstand zum vollvermieteten Haus</h2>
+    </div>
+    <div class="pair">
+      <figure>
+        <img src="wes2-vorher.jpg" width="1024" height="768" alt="Weßlaustraße 2 vor der Sanierung, zugewachsen und leerstehend" loading="lazy">
+        <figcaption><b>Ankauf 2024</b><span>leerstehend, 3 Wohnungen</span></figcaption>
+      </figure>
+      <figure>
+        <img src="wes2-nachher.jpg" width="880" height="660" alt="Weßlaustraße 2 nach der Sanierung" loading="lazy">
+        <figcaption><b>Heute</b><span>7 Wohnungen, 539 m², vollvermietet</span></figcaption>
+      </figure>
+    </div>
   </section>
 
-  <figure class="photo band">
-    <img src="fassade.jpg" width="1448" height="1086" alt="Fensterreihen eines sanierten Altbaus mit heller Putzfassade" loading="eager">
-  </figure>
+  <section id="verfahren">
+    <div class="head">
+      <div class="eyebrow">Verfahren</div>
+      <h2>Vier Schritte, bei jedem Haus dieselben</h2>
+    </div>
+    <div class="steps">
+      <div><h3>01 Ankauf</h3><p>Leerstehende oder stark sanierungsbedürftige Mehrfamilienhäuser in Mittelstädten mit Bahnanbindung.</p></div>
+      <div><h3>02 Sanierung</h3><p>Kernsanierung mit Dachausbau und neuen Grundrissen. So entstehen zusätzliche Wohnungen im Bestand.</p></div>
+      <div><h3>03 Vermietung</h3><p>Sanierter Wohnraum in Lagen, in denen Neubau zu diesen Mieten nicht entsteht.</p></div>
+      <div><h3>04 Verwaltung</h3><p>Die Verwaltung vor Ort bleibt bei uns, auch nach der Übergabe an einen Bestandshalter.</p></div>
+    </div>
+  </section>
 
-  <section id="ueber">
-    <div class="grid">
-      <div class="label">Über NLB</div>
-      <div class="copy">
-        <p>Die NLB Nachhaltige Liegenschaften Brandenburg GmbH erwirbt, entwickelt und hält Wohn- und Gewerbeimmobilien in Brandenburg. Wir arbeiten mit eigenem Kapital, langfristig und ohne Verkaufsdruck.</p>
-        <p>Nachhaltig heißt für uns: Bestand erhalten, wo es sinnvoll ist, energetisch ertüchtigen, statt abzureißen, und so bauen, dass Gebäude auch in fünfzig Jahren noch gebraucht werden.</p>
-        <p>Wir sprechen nicht über einzelne Projekte. Wer uns kennenlernen möchte, meldet sich.</p>
+  <section id="gruppe">
+    <div class="group">
+      <div class="head">
+        <div class="eyebrow">Gruppe</div>
+        <h2>In Brandenburg erprobt, für weitere Regionen vorbereitet</h2>
+      </div>
+      <div class="units">
+        <div><h3>NLB</h3><div class="sub">Nachhaltige Liegenschaften Brandenburg</div><p>Die Brandenburger Einheit. Sie trägt die laufenden Häuser in Jüterbog und Umgebung.</p></div>
+        <div><h3>NLD</h3><div class="sub">Nachhaltige Liegenschaften Deutschland</div><p>Die neue Gesellschaft für weitere Objekte. Sie übernimmt Verfahren, Vertragsmuster und Verwaltungsstandard der NLB.</p></div>
       </div>
     </div>
   </section>
 
+  <section id="einstieg">
+    <div class="doors">
+      <a href="liegenschaften.html"><h3>Liegenschaft anbieten →</h3><p>Wir suchen Altbauten mit Leerstand in Mittelstädten.</p></a>
+      <a href="mietende.html"><h3>Wohnung mieten →</h3><p>Kernsanierte Wohnungen in Jüterbog, teils sofort verfügbar.</p></a>
+      <a href="partner.html"><h3>Partner werden →</h3><p>Für Bestandshalter, Kapitalgeber und Entwicklungspartner.</p></a>
+    </div>
+  </section>
 
   <section id="kontakt">
     <div class="grid">
